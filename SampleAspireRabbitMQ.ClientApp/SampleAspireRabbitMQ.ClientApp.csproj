@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<ItemGroup>
+		<PackageReference Include="Aspire.RabbitMQ.Client" Version="17.0.2" />
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="11.0.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\SampleAspireRabbitMQ.ServiceDefaults\SampleAspireRabbitMQ.ServiceDefaults.csproj" />
+	</ItemGroup>
+
+</Project>

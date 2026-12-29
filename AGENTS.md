@@ -1,6 +1,6 @@
 ﻿# AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-aspire-rabbitmq-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-aspire-rabbitmq**.
 
 ## Read the README first
 
@@ -15,16 +15,16 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-aspire-rabbitmq-sample`
-- Solution: `Aspire.RabbitMQSample.sln`
+- GitHub: `gordon-hung/sample-aspire-rabbitmq`
+- Solution: `SampleAspireRabbitMQ.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Projects:
-  - `Aspire.RabbitMQSample.AppHost/Aspire.RabbitMQSample.AppHost.csproj` (Aspire app host)
-  - `Aspire.RabbitMQSample.ClientApp.UnitTest/Aspire.RabbitMQSample.ClientApp.UnitTest.csproj` (tests)
-  - `Aspire.RabbitMQSample.ClientApp/Aspire.RabbitMQSample.ClientApp.csproj` (web)
-  - `Aspire.RabbitMQSample.ServiceApp.UnitTest/Aspire.RabbitMQSample.ServiceApp.UnitTest.csproj` (tests)
-  - `Aspire.RabbitMQSample.ServiceApp/Aspire.RabbitMQSample.ServiceApp.csproj` (web)
-  - `Aspire.RabbitMQSample.ServiceDefaults/Aspire.RabbitMQSample.ServiceDefaults.csproj` (library)
+  - `SampleAspireRabbitMQ.AppHost/SampleAspireRabbitMQ.AppHost.csproj` (Aspire app host)
+  - `SampleAspireRabbitMQ.ClientApp.UnitTest/SampleAspireRabbitMQ.ClientApp.UnitTest.csproj` (tests)
+  - `SampleAspireRabbitMQ.ClientApp/SampleAspireRabbitMQ.ClientApp.csproj` (web)
+  - `SampleAspireRabbitMQ.ServiceApp.UnitTest/SampleAspireRabbitMQ.ServiceApp.UnitTest.csproj` (tests)
+  - `SampleAspireRabbitMQ.ServiceApp/SampleAspireRabbitMQ.ServiceApp.csproj` (web)
+  - `SampleAspireRabbitMQ.ServiceDefaults/SampleAspireRabbitMQ.ServiceDefaults.csproj` (library)
 
 ## Build and test
 
