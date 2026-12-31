@@ -69,7 +69,8 @@ public abstract class RabbitMqConsumerBackgroundService(
 		}
 		finally
 		{
-			await channel.CloseAsync().ConfigureAwait(false);
+			// stoppingToken is already cancelled here, so it would abort the clean close.
+			await channel.CloseAsync(CancellationToken.None).ConfigureAwait(false);
 			await channel.DisposeAsync().ConfigureAwait(false);
 		}
 	}
