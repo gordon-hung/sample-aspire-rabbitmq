@@ -21,4 +21,4 @@ builder.AddDotnetProject("sample-aspire-rabbitmq-serviceapp", "../SampleAspireRa
 	.WithEnvironment("RABBITMQ_PASSWORD", password)
 	.WithEnvironment("RABBITMQ_TOKEN", token);
 
-builder.Build().Run();
+await builder.Build().RunAsync().ConfigureAwait(false);

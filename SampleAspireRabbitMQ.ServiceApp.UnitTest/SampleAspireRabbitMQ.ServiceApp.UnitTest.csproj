@@ -21,6 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\SampleAspireRabbitMQ.AppHost\SampleAspireRabbitMQ.AppHost.csproj" />
     <ProjectReference Include="..\SampleAspireRabbitMQ.ServiceApp\SampleAspireRabbitMQ.ServiceApp.csproj" />
   </ItemGroup>
 
